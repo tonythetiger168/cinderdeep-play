@@ -6,11 +6,12 @@
     <title>Cinderdeep &#29180;&#28149;</title>
     <meta name="claude:search" content="A playable 3D action RPG test build of Cinderdeep running in the browser. The player fights monsters and a boss in an ember-lit dungeon with auto-battle and skill buttons, styled like a mobile MMO action game.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#unity-container,#unity-fullscreen-container,#unity-canvas{position:fixed!important;inset:0;width:100%!important;height:100%!important;left:0!important;top:0!important;transform:none!important}#unity-footer{display:none}</style>
+    <style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#unity-container,#unity-fullscreen-container,#unity-canvas{position:fixed!important;inset:0;width:100%!important;height:100%!important;left:0!important;top:0!important;transform:none!important}#unity-footer{display:none}#cd-rotate{display:none}@media (orientation:portrait) and (max-width:900px){#cd-rotate{display:flex;position:fixed;inset:0;z-index:99;background:#0b0608;color:#f3c66b;font:600 22px sans-serif;align-items:center;justify-content:center;flex-direction:column;gap:18px}}</style>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
   <body>
+    <div id="cd-rotate"><div style="font-size:64px">&#10227;</div><div>&#35531;&#23559;&#25163;&#27231;&#27243;&#36942;&#20358;&#29609;</div></div>
     <div id="unity-container" class="unity-desktop">
       <div id="unity-fullscreen-container">
         <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
